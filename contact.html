@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="fr">
+ <head>
+  <meta charset="UTF-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="Contactez Rosée Bio via le formulaire interactif." name="description"/>
+  <title>
+   Contact | Rosée Bio
+  </title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+  <link href="css/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="site-header">
+   <a class="logo" href="index.html">
+    Rosée
+    <span>
+     Bio.
+    </span>
+   </a>
+   <nav aria-label="Navigation principale">
+    <ul>
+     <li>
+      <a href="index.html">
+       Accueil
+      </a>
+     </li>
+     <li>
+      <a href="apropos.html">
+       À propos
+      </a>
+     </li>
+     <li>
+      <a href="services.html">
+       Produits
+      </a>
+     </li>
+     <li>
+      <a href="galerie.html">
+       Galerie
+      </a>
+     </li>
+     <li>
+      <a href="contact.html">
+       Contact
+      </a>
+     </li>
+     <li>
+      <a href="index.html#panier">
+       Panier (
+       <span id="cart-count">
+        0
+       </span>
+       )
+      </a>
+     </li>
+    </ul>
+   </nav>
+  </header>
+  <main>
+   <section class="page-banner">
+    <p class="eyebrow">
+     RESTONS EN CONTACT
+    </p>
+    <h1>
+     Contactez-nous
+    </h1>
+    <p>
+     Remplissez le formulaire. Les données valides seront affichées dans le tableau de cette page.
+    </p>
+   </section>
+   <section class="section container contact-layout">
+    <div>
+     <h2>
+      Nous écrire
+     </h2>
+     <p>
+      Les informations saisies sont utilisées uniquement dans cette démonstration locale. Elles ne sont pas envoyées à un serveur.
+     </p>
+     <p>
+      <strong>
+       E-mail :
+      </strong>
+      <a href="mailto:contact@roseebio.example">
+       contact@roseebio.example
+      </a>
+     </p>
+     <p>
+      <strong>
+       Téléphone :
+      </strong>
+      <a href="tel:+21600000000">
+       +216 00 000 000
+      </a>
+     </p>
+     <blockquote>
+      « Chaque message est une occasion d'améliorer notre projet. »
+     </blockquote>
+    </div>
+    <form class="contact-form" id="formContact" novalidate="">
+     <div class="form-row">
+      <div class="field">
+       <label for="nom">
+        Nom
+       </label>
+       <input id="nom" name="nom" placeholder="Votre nom" required="" type="text"/>
+       <span class="error-message" id="erreurNom">
+       </span>
+      </div>
+      <div class="field">
+       <label for="prenom">
+        Prénom
+       </label>
+       <input id="prenom" name="prenom" placeholder="Votre prénom" required="" type="text"/>
+       <span class="error-message" id="erreurPrenom">
+       </span>
+      </div>
+     </div>
+     <div class="field">
+      <label for="email">
+       E-mail
+      </label>
+      <input id="email" name="email" placeholder="exemple@site.com" required="" type="email"/>
+      <span class="error-message" id="erreurEmail">
+      </span>
+     </div>
+     <div class="form-row">
+      <div class="field">
+       <label for="telephone">
+        Téléphone
+       </label>
+       <input id="telephone" name="telephone" placeholder="8 chiffres" required="" type="tel"/>
+       <span class="error-message" id="erreurTelephone">
+       </span>
+      </div>
+      <div class="field">
+       <label for="dateNaissance">
+        Date de naissance
+       </label>
+       <input id="dateNaissance" name="dateNaissance" required="" type="date"/>
+       <span class="error-message" id="erreurDate">
+       </span>
+      </div>
+     </div>
+     <fieldset class="field">
+      <legend>
+       Genre
+      </legend>
+      <label class="choice">
+       <input name="genre" type="radio" value="Femme"/>
+       Femme
+      </label>
+      <label class="choice">
+       <input name="genre" type="radio" value="Homme"/>
+       Homme
+      </label>
+      <label class="choice">
+       <input name="genre" type="radio" value="Autre / préfère ne pas préciser"/>
+       Autre / préfère ne pas préciser
+      </label>
+      <span class="error-message" id="erreurGenre">
+      </span>
+     </fieldset>
+     <fieldset class="field">
+      <legend>
+       Centres d'intérêt (choisissez au moins un)
+      </legend>
+      <label class="choice">
+       <input name="interets" type="checkbox" value="Soins du visage"/>
+       Soins du visage
+      </label>
+      <label class="choice">
+       <input name="interets" type="checkbox" value="Maquillage"/>
+       Maquillage
+      </label>
+      <label class="choice">
+       <input name="interets" type="checkbox" value="Conseils beauté"/>
+       Conseils beauté
+      </label>
+      <span class="error-message" id="erreurInterets">
+      </span>
+     </fieldset>
+     <div class="field">
+      <label for="satisfaction">
+       Notez votre intérêt pour notre univers (1 à 5)
+      </label>
+      <input id="satisfaction" max="5" min="1" name="satisfaction" placeholder="Exemple : 5" type="number"/>
+     </div>
+     <div class="field">
+      <label for="sujet">
+       Sujet
+      </label>
+      <select id="sujet" name="sujet">
+       <option value="Question générale">
+        Question générale
+       </option>
+       <option value="Produits">
+        Produits
+       </option>
+       <option value="Suggestion">
+        Suggestion
+       </option>
+      </select>
+     </div>
+     <div class="field">
+      <label for="message">
+       Message
+      </label>
+      <textarea id="message" name="message" placeholder="Votre message (10 à 300 caractères)" required="" rows="5"></textarea>
+      <span class="error-message" id="erreurMessage">
+      </span>
+     </div>
+     <button class="button" type="submit">
+      Envoyer le formulaire
+     </button>
+     <button class="button button-light" id="reset-contact" type="reset">
+      Effacer
+     </button>
+     <p aria-live="polite" class="form-message" id="form-status">
+     </p>
+    </form>
+   </section>
+   <section class="section container">
+    <div class="section-heading">
+     <p class="eyebrow">
+      MESSAGES VALIDÉS
+     </p>
+     <h2>
+      Tableau des réponses
+     </h2>
+     <p>
+      Les entrées valides apparaissent ici après validation.
+     </p>
+    </div>
+    <div class="table-wrap">
+     <table id="tableResultats">
+      <thead>
+       <tr>
+        <th>
+         Nom
+        </th>
+        <th>
+         Prénom
+        </th>
+        <th>
+         E-mail
+        </th>
+        <th>
+         Téléphone
+        </th>
+        <th>
+         Date
+        </th>
+        <th>
+         Genre
+        </th>
+        <th>
+         Intérêts
+        </th>
+        <th>
+         Note
+        </th>
+        <th>
+         Sujet
+        </th>
+        <th>
+         Message
+        </th>
+        <th>
+         Action
+        </th>
+       </tr>
+      </thead>
+      <tbody id="resultats-body">
+      </tbody>
+     </table>
+    </div>
+   </section>
+  </main>
+  <footer class="site-footer">
+   <div>
+    <a class="logo footer-logo" href="index.html">
+     Rosée
+     <span>
+      Bio.
+     </span>
+    </a>
+    <p>
+     La beauté inspirée par la nature.
+    </p>
+   </div>
+   <p>
+    © 2026 Rosée Bio. Projet pédagogique.
+   </p>
+   <p>
+    <a href="mailto:contact@roseebio.example">
+     contact@roseebio.example
+    </a>
+    ·
+    <a href="tel:+21600000000">
+     +216 00 000 000
+    </a>
+   </p>
+  </footer>
+  <script defer="" src="js/script.js">
+  </script>
+ </body>
+</html>
