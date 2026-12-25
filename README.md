@@ -196,14 +196,14 @@ Rosée Bio est un site web statique réalisé dans un cadre pédagogique.
 
 ## 12. Lien du projet
 
-**Dépôt GitHub :**
+- **Dépôt GitHub :** [projet-web-equipe54](https://github.com/DoniaHajji/projet-web-equipe54)
+- **Site web en ligne :** [Rosée Bio – Accéder au site](https://doniahajji.github.io/projet-web-equipe54/)
 
-[Rosée Bio – Projet Web](https://github.com/DoniaHajji/projet-web-equipe54)
+Le site est hébergé gratuitement avec **GitHub Pages** et est accessible publiquement.
 
-**Site web en ligne :**
+**Hébergement :** GitHub Pages
 
-À compléter après la publication avec GitHub Pages.
-
+**Statut :** Site web publié et accessible publiquement.
 ---
 
 **Projet réalisé dans le cadre du cours de Programmation Web**  
